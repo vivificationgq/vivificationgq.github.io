@@ -37,7 +37,7 @@ export const Footer: React.FC = () => {
                    <span className="font-serif font-bold text-lg">Gs</span>
                 </a>
                 {/* GitHub link placeholder since user asked for github.io hosting */}
-                <a href="#" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-royal flex items-center justify-center hover:bg-parrot transition-colors">
+                <a href="#" className="w-10 h-10 rounded-full bg-royal flex items-center justify-center hover:bg-parrot transition-colors">
                     <Github size={20} />
                 </a>
              </div>
