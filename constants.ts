@@ -5,7 +5,7 @@ export const PERSONAL_INFO = {
   title: "Doctor of Philosophy in Engineering Psychology",
   currentRole: "Post-doc Researcher at IIT (S4HRI)",
   email: "vivificationleslie@gmail.com",
-  phone: "+86 1352 1107 590",
+  phone: "",
   scholar: "https://scholar.google.com/citations?user=CXdjMFIAAAAJ",
   linkedin: "https://www.linkedin.com/in/vivificationgaoqi/",
   twitter: "#",
